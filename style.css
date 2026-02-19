@@ -12,3 +12,8 @@ body {
     margin: auto;
     background-color: white;
 }
+
+.img_link {
+    height: 50px;
+    width: 50px;
+}
