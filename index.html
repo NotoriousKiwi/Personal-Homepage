@@ -4,25 +4,57 @@
     <meta charset="UTF-8">
     <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
     <link rel = "stylesheet" href = "style.css">
+    <link rel = "icon" type = "image/x-icon" href = "images/Kiwi.png">
+    <script src = "rss-feed.js"></script>
     <title>Notorious Kiwi's Homepage</title>
 </head>
 <body>
+    <img class = "banner" src = "images/Banner.jpg"><br>
+    <!-- Top of website links -->
     <!-- ENTERTAINMENT -->
-    <div class = "entertainment"><h1>Entertainment</h1>
-        <a href = "https://roosterteeth.com" target = "_blank"><img class = "img_link" src = "images/RoosterTeeth.jpg"></img></a><br>
-        <a href = "https://youtube.com" target = "_blank">YouTube</a>
-    </div>
+    <span class = "dropdown">
+        <button class = "dropbtn">Entertainment
+            <div class = "dropdown-content">
+        <a href = "https://roosterteeth.com" target = "_blank"><img class = "img_link" src = "images/RoosterTeeth.jpg"></img>RoosterTeeth</a>
+        <a href = "https://youtube.com" target = "_blank"><img class = "img_link" src = "images/YouTube.png"></img>YouTube</a>
+            </div>
+        </button>
+    </span>
+    
     <!-- UTILITIES -->
-    <div class = "utilities"><h1>Utilities</h1>
-        <a href = "https://wolframalpha.com" target = "_blank">Wolfram Alpha</a><br>
-        <a href = "https://worldtimebuddy.com" target = "_blank">World Time Buddy</a>
-    </div>
+    <span class = "dropdown">
+        <button class = "dropbtn">Utilities
+            <div class = "dropdown-content">
+        <a href = "https://wolframalpha.com" target = "_blank"><img class = "img_link" src = "images/WolframAlpha.jpeg"></img>Wolfram Alpha</a>
+        <a href = "https://worldtimebuddy.com" target = "_blank"><img class = "img_link" src = "images/WorldTimeBuddy.png"></img>World Time Buddy</a>
+            </div>
+        </button>
+    </span>
+    
     <!-- NEWS -->
-    <div class = "news"><h1>News</h1>
-        <a href = "https://thisweekinvideogames.com" target = "_blank">This week in Video Games</a><br>
-        <a href = "https://trueachievements.com" target = "_blank">True Achievements</a><br>
-        <a href = "https://wowhead.com" target = "_blank">WoWHead</a><br>
-        <a href = "https://pcgamer.com" target = "_blank">PC Gamer</a>
-    </div>
+    <span class = "dropdown">
+        <button class = "dropbtn">News
+            <div class = "dropdown-content">
+        <a href = "https://thisweekinvideogames.com" target = "_blank"><img class = "img_link" src = "images/TWIV.jpg"></img>TWIV</a>
+        <a href = "https://trueachievements.com" target = "_blank"><img class = "img_link" src = "images/TrueAchievements.png"></img>TrueAchievements</a>
+        <a href = "https://wowhead.com" target = "_blank"><img class = "img_link" src = "images/WoWHead.jpg"></img>WoWHead</a>
+        <a href  = "https://pcgamer.com" target = "_blank"><img class = "img_link" src = "images/PCGamer.jpg"></img>PCGamer</a>
+            </div>
+        </button>
+    </span>
+
+    <!-- SOCIAL MEDIA -->
+    <span class = "dropdown">
+        <button class = "dropbtn">Social Media
+            <div class = "dropdown-content">
+        <a href = "https://instagram.com" target = "_blank"><img class = "img_link" src = "images/Instagram.png"></img>Instagram</a>
+        <a href = "https://reddit.com" target = "_blank"><img class = "img_link" src = "images/Reddit.png"></img>Reddit</a>
+            </div>
+        </button>
+    </span>
+
+    <!-- RSS FEED -->
+     <div id = "feed-container"></div>
+
 </body>
 </html>
